@@ -26,7 +26,6 @@ export default function Navbar() {
             <Link href="/frozen-food" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Katalog Frozen</Link>
             <Link href="/catering" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Catering</Link>
             <Link href="/about" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Tentang Kami</Link>
-            <Link href="/#faq" className="text-gray-700 hover:text-red-600 font-medium transition-colors">FAQ</Link>
           </div>
 
           {/* Cart & Mobile Menu */}
