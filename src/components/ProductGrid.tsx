@@ -26,7 +26,7 @@ export default function ProductGrid({ products }: ProductGridProps) {
       {products.map((product) => (
         <div key={product.id} className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-300 group flex flex-col h-full">
           {/* Image Container */}
-          <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden">
+          <div className="relative aspect-4/3 bg-gray-100 overflow-hidden">
             {/* Shelf Life Badge */}
             <div className="absolute top-3 left-3 z-20 flex items-center gap-1 bg-blue-100 text-blue-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-blue-200 shadow-sm backdrop-blur-sm bg-opacity-90">
               <Snowflake className="h-3 w-3" />
@@ -52,7 +52,7 @@ export default function ProductGrid({ products }: ProductGridProps) {
           </div>
           
           {/* Content Container */}
-          <div className="p-5 flex flex-col flex-grow">
+          <div className="p-5 flex flex-col grow">
             <div className="flex justify-between items-start mb-2">
               <span className="text-xs font-bold text-sky-600 uppercase tracking-wider">{product.category}</span>
               {product.halal && (
@@ -62,7 +62,7 @@ export default function ProductGrid({ products }: ProductGridProps) {
               )}
             </div>
             
-            <h3 className="font-bold text-gray-900 mb-2 leading-tight flex-grow">{product.name}</h3>
+            <h3 className="font-bold text-gray-900 mb-2 leading-tight grow">{product.name}</h3>
             
             <div className="mt-4 pt-4 border-t border-gray-50 flex items-center justify-between">
               <p className="text-lg font-extrabold text-sky-600">
