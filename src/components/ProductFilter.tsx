@@ -27,11 +27,11 @@ export default function ProductFilter({
             <input
               type="radio"
               name="category"
-              className="form-radio h-5 w-5 text-sky-600 border-gray-300 focus:ring-sky-600 cursor-pointer"
+              className="form-radio h-5 w-5 text-red-600 border-gray-300 focus:ring-red-600 cursor-pointer"
               checked={selectedCategory === category}
               onChange={() => setSelectedCategory(category)}
             />
-            <span className={`text-gray-700 group-hover:text-sky-600 transition-colors ${selectedCategory === category ? 'font-semibold text-sky-700' : ''}`}>
+            <span className={`text-gray-700 group-hover:text-red-600 transition-colors ${selectedCategory === category ? 'font-semibold text-red-700' : ''}`}>
               {category}
             </span>
           </label>
@@ -43,11 +43,11 @@ export default function ProductFilter({
         <label className="flex items-center space-x-3 cursor-pointer group">
           <input
             type="checkbox"
-            className="form-checkbox h-5 w-5 text-sky-600 rounded border-gray-300 focus:ring-sky-600 cursor-pointer"
+            className="form-checkbox h-5 w-5 text-red-600 rounded border-gray-300 focus:ring-red-600 cursor-pointer"
             checked={showOnlyHalal}
             onChange={(e) => setShowOnlyHalal(e.target.checked)}
           />
-          <span className="text-gray-700 group-hover:text-sky-600 transition-colors">
+          <span className="text-gray-700 group-hover:text-red-600 transition-colors">
             Hanya 100% Halal
           </span>
         </label>

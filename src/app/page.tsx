@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Leaf, ShieldCheck, Truck, ShoppingCart, ChevronRight, Star } from "lucide-react";
+import { Leaf, ShieldCheck, Truck, ChevronRight, Star } from "lucide-react";
 
 // Dummy data for Best Sellers
 const bestSellers = [
@@ -69,7 +69,7 @@ export default function Home() {
                   className="inline-flex justify-center items-center px-8 py-4 bg-red-600 hover:bg-red-700 text-white font-bold rounded-xl shadow-lg shadow-red-600/30 transition-all hover:-translate-y-1 group"
                 >
                   Katalog Frozen Food
-                  <ShoppingCart className="ml-2 h-5 w-5 group-hover:scale-110 transition-transform" />
+                  <ChevronRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
                 <Link
                   href="/catering"

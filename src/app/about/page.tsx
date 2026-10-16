@@ -37,7 +37,7 @@ export default function AboutPage() {
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Standar Kebersihan & Keamanan</h2>
             <div className="h-1.5 w-24 bg-red-600 mx-auto rounded-full"></div>
             <p className="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
-              Kepercayaan Anda adalah prioritas kami. Ini adalah 3 pilar utama operasional dapur sentral BAKSO UDA.
+              Kepercayaan Anda adalah prioritas kami. Ini adalah pilar utama operasional dapur sentral BAKSO UDA.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">

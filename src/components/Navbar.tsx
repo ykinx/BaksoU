@@ -2,11 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ShoppingCart, Menu, X } from "lucide-react";
-import { useCart } from "@/context/CartContext";
+import { Menu, X } from "lucide-react";
 
 export default function Navbar() {
-  const { cartCount } = useCart();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
@@ -25,19 +23,11 @@ export default function Navbar() {
             <Link href="/" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Home</Link>
             <Link href="/frozen-food" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Katalog Frozen</Link>
             <Link href="/catering" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Catering</Link>
-            <Link href="/about" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Tentang Kami</Link>
+            <Link href="/about" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Tentang Kami</Link> 
           </div>
 
-          {/* Cart & Mobile Menu */}
+          {/* Mobile Menu */}
           <div className="flex items-center space-x-4">
-            <button className="relative p-2 text-gray-700 hover:text-red-600 transition-colors group">
-              <ShoppingCart className="h-6 w-6 group-hover:scale-110 transition-transform" />
-              {cartCount > 0 && (
-                <span className="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform translate-x-1/4 -translate-y-1/4 bg-red-600 rounded-full shadow-sm animate-bounce-slow">
-                  {cartCount}
-                </span>
-              )}
-            </button>
             <button
               type="button"
               className="md:hidden p-2 text-gray-700 hover:text-red-600 transition-colors"
@@ -62,7 +52,7 @@ export default function Navbar() {
             <Link href="/frozen-food" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Katalog Frozen</Link>
             <Link href="/catering" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Catering</Link>
             <Link href="/about" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Tentang Kami</Link>
-            <Link href="/#faq" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">FAQ</Link>
+            <Link href="/faq" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">FAQ</Link>
           </div>
         </div>
       </div>

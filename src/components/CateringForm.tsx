@@ -52,16 +52,16 @@ Terima kasih.`;
   };
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white p-8 rounded-3xl shadow-lg border border-gray-100 max-w-2xl mx-auto">
+    <form onSubmit={handleSubmit} className="bg-white p-8 rounded-3xl shadow-lg border border-gray-100 max-w-2xl mx-auto text-black">
       <div className="text-center mb-8">
         <h3 className="text-2xl font-bold text-gray-900 mb-2">Permintaan Penawaran</h3>
-        <p className="text-gray-500">Isi formulir di bawah ini dan tim kami akan segera menghubungi Anda melalui WhatsApp.</p>
+        <p className="text-black">Isi formulir di bawah ini dan tim kami akan segera menghubungi Anda melalui WhatsApp.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
         {/* Nama Lengkap */}
         <div className="space-y-2">
-          <label className="text-sm font-semibold text-gray-700 flex items-center gap-2">
+          <label className="text-sm font-semibold text-black flex items-center gap-2">
             <User className="h-4 w-4 text-red-600" /> Nama Lengkap
           </label>
           <input
@@ -70,14 +70,14 @@ Terima kasih.`;
             required
             value={formData.name}
             onChange={handleChange}
-            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white"
+            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white text-black"
             placeholder="Contoh: Budi Santoso"
           />
         </div>
 
         {/* Nomor WA */}
         <div className="space-y-2">
-          <label className="text-sm font-semibold text-gray-700 flex items-center gap-2">
+          <label className="text-sm font-semibold text-black flex items-center gap-2">
             <Phone className="h-4 w-4 text-red-600" /> Nomor WhatsApp
           </label>
           <input
@@ -86,14 +86,14 @@ Terima kasih.`;
             required
             value={formData.phone}
             onChange={handleChange}
-            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white"
+            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white text-black"
             placeholder="Contoh: 081234567890"
           />
         </div>
 
         {/* Tanggal Acara */}
         <div className="space-y-2">
-          <label className="text-sm font-semibold text-gray-700 flex items-center gap-2">
+          <label className="text-sm font-semibold text-black flex items-center gap-2">
             <Calendar className="h-4 w-4 text-red-600" /> Tanggal Acara
           </label>
           <input
@@ -102,13 +102,13 @@ Terima kasih.`;
             required
             value={formData.date}
             onChange={handleChange}
-            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white"
+            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white text-black"
           />
         </div>
 
         {/* Jumlah Porsi */}
         <div className="space-y-2">
-          <label className="text-sm font-semibold text-gray-700 flex items-center gap-2">
+          <label className="text-sm font-semibold text-black flex items-center gap-2">
             <Users className="h-4 w-4 text-red-600" /> Jumlah Porsi (Pax)
           </label>
           <input
@@ -118,20 +118,20 @@ Terima kasih.`;
             required
             value={formData.pax}
             onChange={handleChange}
-            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white"
+            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white text-black"
           />
         </div>
 
         {/* Pilihan Paket */}
         <div className="space-y-2 md:col-span-2">
-          <label className="text-sm font-semibold text-gray-700 flex items-center gap-2">
+          <label className="text-sm font-semibold text-black flex items-center gap-2">
             <Package className="h-4 w-4 text-red-600" /> Pilihan Paket
           </label>
           <select
             name="packageType"
             value={formData.packageType}
             onChange={handleChange}
-            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white appearance-none cursor-pointer"
+            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white appearance-none cursor-pointer text-black"
           >
             <option value="Paket Favorit">Paket Favorit (Rp 20.000 / pax)</option>
             <option value="Paket Lumayan">Paket Lumayan (Rp 22.000 / pax)</option>
@@ -143,7 +143,7 @@ Terima kasih.`;
 
         {/* Lokasi Pengiriman */}
         <div className="space-y-2 md:col-span-2">
-          <label className="text-sm font-semibold text-gray-700 flex items-center gap-2">
+          <label className="text-sm font-semibold text-black flex items-center gap-2">
             <MapPin className="h-4 w-4 text-red-600" /> Lokasi Pengiriman / Acara
           </label>
           <textarea
@@ -152,20 +152,20 @@ Terima kasih.`;
             rows={2}
             value={formData.location}
             onChange={handleChange}
-            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white resize-none"
+            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white resize-none text-black"
             placeholder="Detail alamat lengkap pengiriman acara..."
           ></textarea>
         </div>
 
         {/* Catatan Tambahan */}
         <div className="space-y-2 md:col-span-2">
-          <label className="text-sm font-semibold text-gray-700">Catatan Tambahan (Opsional)</label>
+          <label className="text-sm font-semibold text-black">Catatan Tambahan (Opsional)</label>
           <textarea
             name="notes"
             rows={3}
             value={formData.notes}
             onChange={handleChange}
-            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white resize-none"
+            className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors outline-none bg-gray-50 focus:bg-white resize-none text-black"
             placeholder="Ada request khusus seperti alergi makanan, permintaan menu tertentu, dll?"
           ></textarea>
         </div>
@@ -179,7 +179,7 @@ Terima kasih.`;
         Kirim Permintaan via WhatsApp
       </button>
 
-      <p className="text-xs text-center text-gray-400 mt-4">
+      <p className="text-xs text-center text-black mt-4">
         Data Anda aman. Tombol ini hanya akan membuka aplikasi WhatsApp Anda.
       </p>
     </form>

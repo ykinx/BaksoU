@@ -2,17 +2,15 @@
 
 import React from "react";
 import Image from "next/image";
-import { ShoppingCart, Snowflake, CheckCircle } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Snowflake, CheckCircle } from "lucide-react";
 import { Product } from "@/data/products";
-import { useCart } from "@/context/CartContext";
 
 interface ProductGridProps {
   products: Product[];
 }
 
 export default function ProductGrid({ products }: ProductGridProps) {
-  const { addToCart } = useCart();
-
   if (products.length === 0) {
     return (
       <div className="bg-white p-12 rounded-2xl text-center border border-gray-100 shadow-sm w-full">
@@ -54,7 +52,7 @@ export default function ProductGrid({ products }: ProductGridProps) {
           {/* Content Container */}
           <div className="p-5 flex flex-col grow">
             <div className="flex justify-between items-start mb-2">
-              <span className="text-xs font-bold text-sky-600 uppercase tracking-wider">{product.category}</span>
+              <span className="text-xs font-bold text-red-600 uppercase tracking-wider">{product.category}</span>
               {product.halal && (
                 <span className="flex items-center text-xs text-green-600 font-medium" title="100% Halal">
                   <CheckCircle className="h-3 w-3 mr-1" /> Halal
@@ -65,17 +63,15 @@ export default function ProductGrid({ products }: ProductGridProps) {
             <h3 className="font-bold text-gray-900 mb-2 leading-tight grow">{product.name}</h3>
             
             <div className="mt-4 pt-4 border-t border-gray-50 flex items-center justify-between">
-              <p className="text-lg font-extrabold text-sky-600">
+              <p className="text-lg font-extrabold text-red-600">
                 Rp {product.price.toLocaleString("id-ID")}
               </p>
-              <button 
-                onClick={addToCart}
-                className="bg-sky-50 hover:bg-sky-600 text-sky-700 hover:text-white p-2.5 rounded-xl transition-colors duration-200 group/btn focus:ring-2 focus:ring-sky-400 outline-none"
-                aria-label="Tambah ke Keranjang"
-                title="Tambah ke Keranjang"
+              <Link
+                href="#form-pemesanan"
+                className="inline-flex items-center gap-1.5 bg-red-50 hover:bg-red-600 text-red-700 hover:text-white px-3 py-2 rounded-xl text-sm font-semibold transition-colors duration-200 focus:ring-2 focus:ring-red-400 outline-none"
               >
-                <ShoppingCart className="h-5 w-5 transform group-hover/btn:scale-110 transition-transform" />
-              </button>
+                Pesan <ArrowRight className="h-4 w-4" />
+              </Link>
             </div>
           </div>
         </div>
