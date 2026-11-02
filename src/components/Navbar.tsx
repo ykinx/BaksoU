@@ -49,8 +49,8 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 py-3 sm:px-6">
           <div className="flex flex-col">
             <Link href="/" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Home</Link>
-            <Link href="/frozen-food" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Katalog Frozen</Link>
-            <Link href="/catering" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Catering</Link>
+            <Link href="/frozen-food" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Katalog Frozen Food</Link>
+            <Link href="/catering" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Katalog Catering</Link>
             <Link href="/about" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">Tentang Kami</Link>
             <Link href="/faq" onClick={() => setIsMobileMenuOpen(false)} className="py-3 text-gray-700 hover:text-red-600 font-medium transition-colors">FAQ</Link>
           </div>
