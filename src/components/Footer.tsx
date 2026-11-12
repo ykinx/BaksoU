@@ -14,14 +14,6 @@ export default function Footer() {
             <p className="mb-6 text-gray-400 max-w-md">
               Solusi praktis catering acara dan frozen food berkualitas untuk keluarga Anda. Lezat, higienis, dan terpercaya.
             </p>
-            <div className="flex gap-4">
-              <div className="bg-white/10 px-4 py-2 rounded-lg border border-gray-700 flex items-center justify-center">
-                <span className="font-bold text-sm text-green-400">100% HALAL</span>
-              </div>
-              <div className="bg-white/10 px-4 py-2 rounded-lg border border-gray-700 flex items-center justify-center">
-                <span className="font-bold text-sm text-white">PIRT Certified</span>
-              </div>
-            </div>
           </div>
 
           {/* Quick Links */}
@@ -50,7 +42,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center">
                 <Mail className="h-5 w-5 text-red-600 mr-3 shrink-0" />
-                <span>halo@baksouda.com</span>
+                <span>Baksouda2@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -67,7 +59,7 @@ export default function Footer() {
 
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/6281234567890" 
+        href="https://wa.me/6289601368662" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-all transform hover:scale-110 z-50 flex items-center justify-center group"
