@@ -52,13 +52,13 @@ Terima kasih.`;
   };
 
   return (
-    <form onSubmit={handleSubmit} className="bg-white p-8 rounded-3xl shadow-lg border border-gray-100 max-w-2xl mx-auto text-black">
-      <div className="text-center mb-8">
-        <h3 className="text-2xl font-bold text-gray-900 mb-2">Permintaan Penawaran</h3>
+    <form onSubmit={handleSubmit} className="bg-white p-5 sm:p-8 rounded-3xl shadow-lg border border-gray-100 max-w-2xl mx-auto text-black">
+      <div className="text-center mb-6 sm:mb-8">
+        <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2">Permintaan Penawaran</h3>
         <p className="text-black">Isi formulir di bawah ini dan tim kami akan segera menghubungi Anda melalui WhatsApp.</p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-6">
         {/* Nama Lengkap */}
         <div className="space-y-2">
           <label className="text-sm font-semibold text-black flex items-center gap-2">

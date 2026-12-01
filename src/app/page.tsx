@@ -51,15 +51,15 @@ export default function Home() {
         <div className="absolute top-1/2 -left-24 w-72 h-72 bg-amber-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="pt-20 pb-24 md:pt-32 md:pb-36 flex flex-col md:flex-row items-center gap-12">
+          <div className="pt-14 pb-16 md:pt-32 md:pb-36 flex flex-col md:flex-row items-center gap-8 md:gap-12">
             <div className="flex-1 text-center md:text-left">
-              <div className="inline-block px-4 py-2 bg-amber-100 text-red-700 font-semibold rounded-full text-sm mb-6 shadow-sm border border-amber-200">
+              <div className="inline-block px-3 sm:px-4 py-2 bg-amber-100 text-red-700 font-semibold rounded-full text-xs sm:text-sm mb-5 sm:mb-6 shadow-sm border border-amber-200">
                 🚀 #1 Pilihan Keluarga Indonesia
               </div>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-6 tracking-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-5 sm:mb-6 tracking-tight">
                 Solusi Praktis <span className="text-transparent bg-clip-text bg-linear-to-r from-red-600 to-red-500">Catering Acara</span> & <span className="text-red-600">Frozen Food</span> Berkualitas
               </h1>
-              <p className="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto md:mx-0 leading-relaxed">
+              <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-8 sm:mb-10 max-w-2xl mx-auto md:mx-0 leading-relaxed">
                 Nikmati hidangan lezat berstandar restoran di rumah atau percayakan catering acara spesial Anda kepada kami. Tanpa ribet, selalu fresh, dan higienis.
               </p>
 
@@ -94,13 +94,13 @@ export default function Home() {
               </div>
 
               {/* Floating Badge */}
-              <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-gray-100 flex items-center gap-4 animate-bounce-slow">
-                <div className="bg-green-100 p-3 rounded-full">
-                  <Star className="h-6 w-6 text-green-500 fill-green-500" />
+              <div className="absolute -bottom-5 left-2 sm:-bottom-6 sm:-left-6 bg-white p-3 sm:p-4 rounded-2xl shadow-xl border border-gray-100 flex items-center gap-3 sm:gap-4 animate-bounce-slow">
+                <div className="bg-green-100 p-2 sm:p-3 rounded-full">
+                  <Star className="h-5 w-5 sm:h-6 sm:w-6 text-green-500 fill-green-500" />
                 </div>
                 <div>
-                  <p className="text-sm text-gray-500 font-medium">Rating Pelanggan</p>
-                  <p className="text-lg font-bold text-gray-900">4.9/5 (10k+ Ulasan)</p>
+                  <p className="text-xs sm:text-sm text-gray-500 font-medium">Rating Pelanggan</p>
+                  <p className="text-sm sm:text-lg font-bold text-gray-900">4.9/5 (10k+ Ulasan)</p>
                 </div>
               </div>
             </div>
@@ -109,17 +109,17 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="py-20 bg-gray-50 border-t border-gray-100">
+      <section className="py-12 sm:py-16 md:py-20 bg-gray-50 border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Kenapa Memilih BAKSO UDA?</h2>
+          <div className="text-center mb-10 sm:mb-16">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4">Kenapa Memilih BAKSO UDA?</h2>
             <div className="h-1.5 w-24 bg-red-600 mx-auto rounded-full"></div>
             <p className="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">Kami berkomitmen memberikan kualitas terbaik untuk setiap hidangan yang sampai ke meja makan Anda.</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8 md:gap-10">
             {/* Feature 1 */}
-            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
               <div className="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-600 transition-colors duration-300">
                 <Leaf className="h-8 w-8 text-red-600 group-hover:text-white transition-colors duration-300" />
               </div>
@@ -130,7 +130,7 @@ export default function Home() {
             </div>
 
             {/* Feature 2 */}
-            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
               <div className="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-600 transition-colors duration-300">
                 <ShieldCheck className="h-8 w-8 text-red-600 group-hover:text-white transition-colors duration-300" />
               </div>
@@ -141,7 +141,7 @@ export default function Home() {
             </div>
 
             {/* Feature 3 */}
-            <div className="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
+            <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm hover:shadow-xl transition-shadow duration-300 border border-gray-100 group">
               <div className="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-red-600 transition-colors duration-300">
                 <Truck className="h-8 w-8 text-red-600 group-hover:text-white transition-colors duration-300" />
               </div>
@@ -155,11 +155,11 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-red-600 py-20 relative overflow-hidden">
+      <section className="bg-red-600 py-12 sm:py-16 md:py-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/food.png')] opacity-10 mix-blend-overlay"></div>
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-6">Siap Menyajikan Hidangan Spesial?</h2>
-          <p className="text-amber-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+          <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-5 sm:mb-6">Siap Menyajikan Hidangan Spesial?</h2>
+          <p className="text-amber-100 text-base sm:text-lg md:text-xl mb-8 sm:mb-10 max-w-2xl mx-auto">
             Hubungi kami sekarang untuk mendiskusikan kebutuhan catering acara Anda atau pesan langsung produk frozen food favorit keluarga.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

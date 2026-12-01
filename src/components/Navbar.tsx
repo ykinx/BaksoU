@@ -30,7 +30,7 @@ export default function Navbar() {
           <div className="flex items-center space-x-4">
             <button
               type="button"
-              className="md:hidden p-2 text-gray-700 hover:text-red-600 transition-colors"
+              className="md:hidden p-2.5 text-gray-700 hover:text-red-600 transition-colors"
               aria-label={isMobileMenuOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
               aria-controls="mobile-navigation"
               aria-expanded={isMobileMenuOpen}

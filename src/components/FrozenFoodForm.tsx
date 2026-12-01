@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { MapPin, Package, Phone, Send, User } from "lucide-react";
 import { products } from "@/data/products";
 
-const WHATSAPP_NUMBER = "6289601368662";
+const WHATSAPP_NUMBER = "6281368356666";
 
 export default function FrozenFoodForm() {
   const [submissionError, setSubmissionError] = useState("");
@@ -65,10 +65,10 @@ Terima kasih.`;
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white p-8 rounded-3xl shadow-lg border border-gray-100 max-w-2xl mx-auto text-black"
+      className="bg-white p-5 sm:p-8 rounded-3xl shadow-lg border border-gray-100 max-w-2xl mx-auto text-black"
     >
-      <div className="text-center mb-8">
-        <h3 className="text-2xl font-bold text-gray-900 mb-2">Form Pemesanan Frozen Food</h3>
+      <div className="text-center mb-6 sm:mb-8">
+        <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2">Form Pemesanan Frozen Food</h3>
         <p className="text-black">
           Isi formulir berikut dan lanjutkan pemesanan melalui WhatsApp.
         </p>
@@ -80,7 +80,7 @@ Terima kasih.`;
         </p>
       )}
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 mb-6">
         <div className="space-y-2">
           <label htmlFor="frozen-name" className="text-sm font-semibold text-black flex items-center gap-2">
             <User className="h-4 w-4 text-red-600" /> Nama Lengkap

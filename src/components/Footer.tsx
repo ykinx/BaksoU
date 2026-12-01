@@ -3,12 +3,12 @@ import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-300 pt-16 pb-8">
+    <footer className="bg-gray-900 text-gray-300 pt-12 sm:pt-16 pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 mb-10 sm:mb-12">
           {/* Brand & Certifications */}
           <div className="col-span-1 md:col-span-2">
-            <Link href="/" className="text-3xl font-bold text-red-600 inline-block mb-4">
+            <Link href="/" className="text-2xl sm:text-3xl font-bold text-red-600 inline-block mb-4">
               BAKSO <span className="text-white">UDA</span>
             </Link>
             <p className="mb-6 text-gray-400 max-w-md">
@@ -47,9 +47,9 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+        <div className="border-t border-gray-800 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left text-sm text-gray-500">
           <p>&copy; {new Date().getFullYear()} BAKSO UDA. All rights reserved.</p>
-          <div className="mt-4 md:mt-0 space-x-4">
+          <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 md:justify-start">
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
           </div>
@@ -61,7 +61,7 @@ export default function Footer() {
         href="https://wa.me/6281368356666" 
         target="_blank" 
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-all transform hover:scale-110 z-50 flex items-center justify-center group"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 bg-green-500 text-white p-3 sm:p-4 rounded-full shadow-lg hover:bg-green-600 transition-all transform hover:scale-110 z-50 flex items-center justify-center group"
         aria-label="Chat di WhatsApp"
       >
         <MessageCircle className="h-7 w-7" />
