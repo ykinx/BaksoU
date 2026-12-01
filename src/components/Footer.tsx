@@ -22,9 +22,8 @@ export default function Footer() {
             <ul className="space-y-3">
               <li><Link href="/" className="hover:text-red-600 transition-colors">Home</Link></li>
               <li><Link href="#katalog" className="hover:text-red-600 transition-colors">Katalog Frozen</Link></li>
-              <li><Link href="#catering" className="hover:text-red-600 transition-colors">Catering Acara</Link></li>
+              <li><Link href="catering" className="hover:text-red-600 transition-colors">Catering Acara</Link></li>
               <li><Link href="/about" className="hover:text-red-600 transition-colors">Tentang Kami</Link></li>
-              <li><Link href="#faq" className="hover:text-red-600 transition-colors">FAQ</Link></li>
             </ul>
           </div>
 
@@ -38,7 +37,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center">
                 <Phone className="h-5 w-5 text-red-600 mr-3 shrink-0" />
-                <span>+62 812-3456-7890</span>
+                <span>+62 813-6835-6666</span>
               </li>
               <li className="flex items-center">
                 <Mail className="h-5 w-5 text-red-600 mr-3 shrink-0" />
@@ -59,7 +58,7 @@ export default function Footer() {
 
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/6289601368662" 
+        href="https://wa.me/6281368356666" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-all transform hover:scale-110 z-50 flex items-center justify-center group"

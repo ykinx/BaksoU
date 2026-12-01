@@ -164,7 +164,7 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              href="https://wa.me/6289601368662"
+              href="https://wa.me/6281368356666"
               target="_blank"
               className="inline-flex justify-center items-center px-8 py-4 bg-white text-red-700 font-bold rounded-xl shadow-lg hover:bg-gray-50 transition-all hover:-translate-y-1"
             >

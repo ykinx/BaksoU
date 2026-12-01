@@ -2,7 +2,8 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Info, Snowflake } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, CheckCircle2, Info } from "lucide-react";
 import { Product } from "@/data/products";
 
 interface ProductGridProps {
@@ -31,7 +32,13 @@ export default function ProductGrid({ products }: ProductGridProps) {
               <div className={`absolute top-4 left-4 z-30 ${accentBg} text-white text-xs font-bold px-3 py-1 rounded-full shadow-md`}>
                 {product.category}
               </div>
-              <Snowflake className="h-24 w-24 text-white/20 group-hover:scale-110 transition-transform duration-500" />
+              <Image
+                src={product.image}
+                alt={product.name}
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
               <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent pointer-events-none"></div>
               <div className="absolute bottom-4 left-4 right-4 z-20">
                 <h3 className="text-2xl font-bold text-white drop-shadow-md">{product.name}</h3>
@@ -39,7 +46,7 @@ export default function ProductGrid({ products }: ProductGridProps) {
             </div>
 
             <div className="p-8 grow flex flex-col">
-              <p className="text-gray-600 mb-6 italic">Frozen food praktis untuk stok hidangan di rumah.</p>
+              <p className="text-gray-600 mb-6">{product.description}</p>
 
               <div className="mb-6 grow">
                 <h4 className="font-semibold text-gray-900 mb-3 border-b pb-2">Detail Produk:</h4>

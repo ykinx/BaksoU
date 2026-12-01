@@ -45,7 +45,7 @@ ${formData.notes ? formData.notes : "-"}
 Terima kasih.`;
 
     const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/6289601368662?text=${encodedMessage}`;
+    const whatsappUrl = `https://wa.me/6281368356666?text=${encodedMessage}`;
 
     // Open in new tab
     window.open(whatsappUrl, "_blank");
