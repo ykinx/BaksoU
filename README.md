@@ -1,36 +1,134 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BAKSO UDA
 
-## Getting Started
+Website profil, katalog frozen food, dan pemesanan catering untuk BAKSO UDA. Dibangun dengan Next.js App Router dan Tailwind CSS.
 
-First, run the development server:
+## Fitur
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Beranda dengan profil layanan, keunggulan produk, dan ajakan pemesanan.
+- Katalog frozen food beserta filter dan pemesanan WhatsApp.
+- Pilihan paket catering beserta harga, minimum pesanan, dan daftar menu.
+- Form pemesanan catering dan frozen food.
+- Tampilan responsif untuk desktop dan perangkat mobile.
+- Navigasi dan komponen ikon menggunakan Lucide React.
+
+## Teknologi
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Lucide React
+- ESLint
+
+## Struktur Proyek
+
+```text
+src/
+├── app/
+│   ├── about/
+│   ├── catering/
+│   ├── frozen-food/
+│   ├── layout.tsx
+│   └── page.tsx
+├── components/
+├── data/
+└── app/globals.css
+public/
+└── images/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Persyaratan
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Node.js 20.9 atau lebih baru
+- npm
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Menjalankan Secara Lokal
 
-## Learn More
+1. Instal dependency:
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. Jalankan development server:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+3. Buka `http://localhost:3000`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Perintah yang Tersedia
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run dev     # Menjalankan development server
+npm run build   # Membuat production build
+npm run start   # Menjalankan hasil production build
+npm run lint    # Menjalankan ESLint
+```
+
+Untuk memvalidasi instalasi bersih dan build seperti lingkungan CI:
+
+```bash
+npm ci
+npm run build
+```
+
+## Build untuk Produksi
+
+```bash
+npm run build
+npm run start
+```
+
+Build statis Next.js akan dibuat oleh perintah `next build`. Pastikan semua aset pada `public/images/` tersedia dan semua import dependency sudah tercantum di `package.json`.
+
+## Deploy ke Vercel
+
+1. Push perubahan ke branch yang digunakan proyek Vercel:
+
+   ```bash
+   git add package.json package-lock.json
+   git commit -m "Update dependencies"
+   git push origin main
+   ```
+
+2. Hubungkan repository GitHub ke Vercel atau gunakan CLI:
+
+   ```bash
+   npx vercel
+   ```
+
+3. Pastikan pengaturan Vercel menggunakan:
+   - Framework: `Next.js`
+   - Root Directory: `./`
+   - Install Command: `npm ci`
+   - Build Command: `npm run build`
+
+Jangan menghapus `package-lock.json` tanpa alasan. Jika dependency berubah, sinkronkan lockfile dengan:
+
+```bash
+npm install
+npm ci
+npm run build
+```
+
+## Troubleshooting
+
+### Cannot resolve 'lucide-react'
+
+Pastikan dependency tersimpan di `package.json` dan lockfile diperbarui:
+
+```bash
+npm install lucide-react
+npm ci
+npm run build
+```
+
+### Peringatan ESLint deprecated
+
+Peringatan seperti `eslint@9.39.5: This version is no longer supported` menandakan versi ESLint lama atau tidak lagi didukung. Peringatan ini tidak selalu menghentikan build. Perbarui paket ESLint dan `eslint-config-next` secara bersama-sama setelah proyek siap diuji.
+
+### Peringatan install-scripts
+
+Peringatan bahwa `unrs-resolver` memiliki install script yang belum disetujui berasal dari kebijakan npm yang membatasi skrip postinstall. Jangan menyetujui skrip tanpa memeriksa paketnya terlebih dahulu. Peringatan ini sendiri tidak selalu menjadi penyebab kegagalan build.
