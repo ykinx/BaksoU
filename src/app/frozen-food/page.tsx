@@ -31,8 +31,8 @@ export default function FrozenFoodCatalog() {
         </div>
       </section>
 
-      <section id="form-pemesanan" className="py-12 sm:py-16 md:py-20 bg-white border-t border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section id="form-pemesanan" className="py-6 sm:py-16 md:py-20 bg-[#faf8f5] border-t border-stone-100">
+        <div className="max-w-7xl mx-auto px-0 sm:px-6 lg:px-8">
           <FrozenFoodForm />
         </div>
       </section>
